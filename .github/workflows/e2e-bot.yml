@@ -10,8 +10,6 @@ on:
         required: false
         type: string
         default: deepseek-v4-pro
-  schedule:
-    - cron: "0 3 * * *"
 
 permissions:
   contents: read
